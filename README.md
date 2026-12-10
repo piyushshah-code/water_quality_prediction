@@ -1,8 +1,6 @@
 
 # Water Quality Prediction and Analysis
 
-## VOIS AICTE Batch 2 (2026–2027)
-
 ### Project Overview
 This project uses machine learning classification algorithms to predict whether water samples are potable or non-potable based on their chemical and physical measurements.
 
